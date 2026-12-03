@@ -1,3 +1,8 @@
+## 5.3.0
+
+* Tests and example use `material_ui` instead of the deprecated `package:flutter/material.dart`
+* Requires Dart `^3.13.0` and Flutter `>=3.47.0`
+
 ## 5.2.7
 
 * Drop the `funding` link: the Patreon page it named returns 404

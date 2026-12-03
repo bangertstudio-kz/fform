@@ -4,7 +4,7 @@ import 'package:example/src/screens/login_screen.dart';
 import 'package:example/src/screens/multi_screen.dart';
 import 'package:fform/fform.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class MyFFormObserver extends FFormObserver {
   @override
