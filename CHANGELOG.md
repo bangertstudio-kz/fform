@@ -1,3 +1,7 @@
+## 5.3.1
+
+* Repository moved to https://github.com/bangertstudio-kz/fform
+
 ## 5.3.0
 
 * Tests and example use `material_ui` instead of the deprecated `package:flutter/material.dart`

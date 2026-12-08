@@ -67,7 +67,7 @@ To set up the project locally:
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/contributors-company/fform.git
+   git clone https://github.com/bangertstudio-kz/fform.git
    ```
 
 2. **Navigate to the project directory**:

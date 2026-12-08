@@ -14,29 +14,29 @@
   <a href="https://pub.dev/packages/fform">
     <img src="https://img.shields.io/pub/dm/fform?style=flat&color=blue&logo=dart&label=Downloads" alt="Pub Monthly Downloads" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform">
-    <img src="https://img.shields.io/github/stars/AlexHCJP/fform?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
+  <a href="https://github.com/bangertstudio-kz/fform">
+    <img src="https://img.shields.io/github/stars/bangertstudio-kz/fform?style=flat&logo=github&colorB=deeppink&label=Stars" alt="Star on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform">
-    <img src="https://img.shields.io/github/forks/AlexHCJP/fform?color=orange&label=Forks&logo=github" alt="Forks on Github" />
+  <a href="https://github.com/bangertstudio-kz/fform">
+    <img src="https://img.shields.io/github/forks/bangertstudio-kz/fform?color=orange&label=Forks&logo=github" alt="Forks on Github" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/AlexHCJP/fform?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
+  <a href="https://github.com/bangertstudio-kz/fform/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/bangertstudio-kz/fform?style=flat&logo=github&colorB=yellow&label=Contributors" alt="Contributors" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform/issues">
-    <img src="https://img.shields.io/github/issues/AlexHCJP/fform?label=Issues&logo=github&color=purple" alt="Issues" />
+  <a href="https://github.com/bangertstudio-kz/fform/issues">
+    <img src="https://img.shields.io/github/issues/bangertstudio-kz/fform?label=Issues&logo=github&color=purple" alt="Issues" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform/actions/workflows/checkout.yml">
-    <img src="https://github.com/AlexHCJP/fform/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
+  <a href="https://github.com/bangertstudio-kz/fform/actions/workflows/checkout.yml">
+    <img src="https://github.com/bangertstudio-kz/fform/actions/workflows/checkout.yml/badge.svg" alt="Build Status" />
   </a>
   <a href="https://codecov.io/gh/AlexHCJP/fform">
     <img src="https://img.shields.io/codecov/c/github/AlexHCJP/fform?label=Coverage&logo=codecov" alt="Coverage" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform">
-    <img src="https://img.shields.io/github/languages/code-size/AlexHCJP/fform?logo=github&color=blue&label=Size" alt="Code size" />
+  <a href="https://github.com/bangertstudio-kz/fform">
+    <img src="https://img.shields.io/github/languages/code-size/bangertstudio-kz/fform?logo=github&color=blue&label=Size" alt="Code size" />
   </a>
-  <a href="https://github.com/AlexHCJP/fform/blob/HEAD/LICENSE">
-    <img src="https://img.shields.io/github/license/AlexHCJP/fform?label=License&color=red&logo=Leanpub" alt="License" />
+  <a href="https://github.com/bangertstudio-kz/fform/blob/HEAD/LICENSE">
+    <img src="https://img.shields.io/github/license/bangertstudio-kz/fform?label=License&color=red&logo=Leanpub" alt="License" />
   </a>
   <a href="https://pub.dev/packages/fform">
     <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-blue.svg?logo=flutter" alt="Platform" />

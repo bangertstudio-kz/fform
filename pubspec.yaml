@@ -1,10 +1,10 @@
 name: fform
 description: FForm is a dart package to build forms with a lot of fields and validations.
-version: 5.3.0
+version: 5.3.1
 
-homepage: https://github.com/AlexHCJP/fform
-repository: https://github.com/AlexHCJP/fform
-issue_tracker: https://github.com/AlexHCJP/fform/issues
+homepage: https://github.com/bangertstudio-kz/fform
+repository: https://github.com/bangertstudio-kz/fform
+issue_tracker: https://github.com/bangertstudio-kz/fform/issues
 
 topics:
   - form
