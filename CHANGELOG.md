@@ -1,3 +1,7 @@
+## 5.3.2
+
+* Format the code with the current Dart formatter
+
 ## 5.3.1
 
 * Repository moved to https://github.com/bangertstudio-kz/fform

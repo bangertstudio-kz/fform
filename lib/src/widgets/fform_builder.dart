@@ -17,8 +17,11 @@ import 'package:flutter/widgets.dart';
 /// }
 /// ```
 /// {@endtemplate}
-typedef FFormWidgetBuilder<T extends FForm> =
-    Widget Function(BuildContext context, T form, Widget? child);
+typedef FFormWidgetBuilder<T extends FForm> = Widget Function(
+  BuildContext context,
+  T form,
+  Widget? child,
+);
 
 /// {@template fform_builder_class}
 /// A widget that builds and manages the state of a form.
